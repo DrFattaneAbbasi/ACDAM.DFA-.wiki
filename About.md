@@ -1,13 +1,14 @@
 
-![۲۰۲۲۰۸۳۱_۱۹۲۷۴۳](https://user-images.githubusercontent.com/112531956/187720551-5dfe544f-7d6d-4394-8e32-d36cad0de3b2.jpg)
  ‌                        
 
 
                                             
+                       
+![poster_2022-08-31-081731](https://user-images.githubusercontent.com/112531956/187722416-a682c22e-26d4-4bc7-bc23-8b415be8a318.png)
                           In the name of him who is the creator of beauty
                    
                     Hello dear friends (especially beauticians and lovers and  
-     !               supporters of the world of aesthetics), welcome to mypage, 
+     !              supporters of the world of aesthetics), welcome to mypage, 
                     dear introduction.My name is Dr. Fataneh Abbasi, I have 
                     education (skin and beauty specialist). Ihave beenworking 
                     in the field of beauty since 2000, I have completed 
