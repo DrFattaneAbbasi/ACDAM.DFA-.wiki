@@ -1,7 +1,9 @@
 ‌                In the name of him who is the creator of beauty
+
 ![۲۰۲۲۰۸۳۱_۱۹۲۷۴۳]
 (https://user-images.githubusercontent.com/
 112531956/187713834-1a201807-2aa2-4082-a8b5-260e6d8b1f3f.jpg)
+
 Hello dear friends (especially beauticians and lovers and          
 supporters of the world of aesthetics), welcome 
 to my page, dear introduction.
