@@ -1,0 +1,2 @@
+Welcome to the ACDAM.DFA- wiki!
+Where nature stops, art begins. He who expects all four seasons to be spring does not know himself, nor nature, nor life.The more I thought about the nature of nature, the more I was amazed and surprised by the creator's creativity, and in preserving the beauty deeper and more diligently than yesterday..... Be the best and the first.  DR.FATTANE ABBASI COSMETIC S DERMATOLOGIST
