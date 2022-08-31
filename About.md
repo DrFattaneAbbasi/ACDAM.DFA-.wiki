@@ -1,10 +1,8 @@
 ‌                In the name of him who is the creator of beauty
 
- [۲۰۲۲۰۸۳۱_۱۹۲۷۴۳](https://user-images.githubusercontent.com/112531956/187711181-aa68a9fd-9e86-476c-9fe3-4e10cafa6cf4.jpg)
-
-
-
 Hello dear friends (especially beauticians and lovers and          
+![۲۰۲۲۰۸۳۱_۱۹۲۷۴۳](https://user-images.githubusercontent.com/112531956/187713834-1a201807-2aa2-4082-a8b5-260e6d8b1f3f.jpg)
+
 supporters of the world of aesthetics), welcome 
 to my page, dear introduction.
  My name is Dr. Fataneh Abbasi, I have education 
