@@ -7,7 +7,7 @@
                           In the name of him who is the creator of beauty
                    
                     Hello dear friends (especially beauticians and lovers and  
-                    supporters of the world of aesthetics), welcome to mypage, 
+     !               supporters of the world of aesthetics), welcome to mypage, 
                     dear introduction.My name is Dr. Fataneh Abbasi, I have 
                     education (skin and beauty specialist). Ihave beenworking 
                     in the field of beauty since 2000, I have completed 
@@ -20,4 +20,4 @@
  🔸️ holder of Canadian WES documents and approved by the Ministry of Science, Research and Technology
  🔸️Holder of commendation and lasting face statue 98
  🔸️ Holder of MTC documents, tablet and statue
- And I proudly say: science and knowledge, aesthetics gives me a sense of freshness and freshness, and I love this whisper of the sense of beauty's ability indescribably, and for this reason;  For me, this is not just my work, but my love!!!! Being first has always been important to me, not in terms of grades but in learning science... and for this, you should always try to be the first, and what is not the first is not worth it.  .... Be the first or the best.!
+ And I proudly say: science and knowledge, aesthetics gives me a sense of freshness and freshness, and I love this whisper of the sense of beauty's ability indescribably, and for this reason;  For me, this is not just my work, but my love!!!! Being first has always been important to me, not in terms of grades but in learning science... and for this, you should always try to be the first, and what is not the first is not worth it.  .... Be the first or the best.
